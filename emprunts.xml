@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<emprunts>
+
+    <emprunt numero="01">
+        <ISBN>978-1-2345-6789-0</ISBN>
+        <matriculeEtudiant>ETU-10001</matriculeEtudiant>
+        <dateEmprunt>2025-10-20</dateEmprunt>
+        <dateRetourPrevue>2025-11-04</dateRetourPrevue>
+        <statut>EnCours</statut>
+    </emprunt>
+
+    <emprunt numero="02">
+        <ISBN>978-1-2345-6789-2</ISBN>
+        <matriculeEtudiant>ETU-10003</matriculeEtudiant>
+        <dateEmprunt>2025-09-10</dateEmprunt>
+        <dateRetourPrevue>2025-09-30</dateRetourPrevue>
+        <statut>Retourné</statut>
+    </emprunt>
+
+    <emprunt numero="03">
+        <ISBN>978-1-2345-6789-3</ISBN>
+        <matriculeEtudiant>ETU-10002</matriculeEtudiant>
+        <dateEmprunt>2025-09-01</dateEmprunt>
+        <dateRetourPrevue>2025-09-15</dateRetourPrevue>
+        <statut>EnRetard</statut>
+    </emprunt>
+</emprunts>

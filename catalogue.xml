@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogue >
+
+    <livre ISBN="978-1-2345-6789-0" lang="fr">
+        <titre>Une si longue lettre</titre>
+        <auteur>Mariama ba</auteur>
+        <editeur>pimpi</editeur>
+        <anneePublication>1995</anneePublication>
+        <categorie>Roman</categorie>
+        <exemplairesDisponibles>20</exemplairesDisponibles>
+    </livre>
+
+    <livre ISBN="978-1-2345-6789-1" lang="fr">
+        <titre>Le pagne noir</titre>
+        <auteur>Bernard Dadie</auteur>
+        <editeur>pimpi</editeur>
+        <anneePublication>2005</anneePublication>
+        <categorie>Roman négro africain</categorie>
+        <exemplairesDisponibles>15</exemplairesDisponibles>
+    </livre>
+
+    <livre ISBN="978-1-2345-6789-2" langue="fr">
+        <titre>Le lac</titre>
+        <auteur>musset</auteur>
+        <editeur>pimpi</editeur>
+        <anneePublication>2015</anneePublication>
+        <categorie>Poesie</categorie>
+        <exemplairesDisponibles>5</exemplairesDisponibles>
+    </livre>
+
+    <livre ISBN="978-1-2345-6789-3" langue="fr">
+        <titre>Les Misérables</titre>
+        <auteur>Victor Hugo</auteur>
+        <editeur>Gallimard</editeur>
+        <anneePublication>1862</anneePublication>
+        <categorie>Littérature</categorie>
+        <exemplairesDisponibles>20</exemplairesDisponibles>
+    </livre>
+
+    <livre ISBN="978-1-2345-6789-4" langue="fr">
+        <titre>maimouna</titre>
+        <auteur>Abdoulaye Sadji</auteur>
+        <editeur>pimpi</editeur>
+        <anneePublication>2010</anneePublication>
+        <categorie>Contes</categorie>
+        <exemplairesDisponibles>10</exemplairesDisponibles>
+    </livre>
+</catalogue>

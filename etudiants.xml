@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<etudiants >
+    <etudiant matricule="ETU-10001">
+        <nomPrenom>Aliou Fall</nomPrenom>
+        <email>aliou.fall@isep.sn</email>
+        <filiere>Informatique</filiere>
+        <niveau>L3</niveau>
+    </etudiant>
+
+    <etudiant matricule="ETU-10002">
+        <nomPrenom>Fatou Diop</nomPrenom>
+        <email>fatou.diop@isep.sn</email>
+        <filiere>Mathématiques</filiere>
+        <niveau>M1</niveau>
+    </etudiant>
+
+    <etudiant matricule="ETU-10003">
+        <nomPrenom>Mohamed Sarr</nomPrenom>
+        <email>mohamed.sarr@isep.sn</email>
+        <filiere>Physique</filiere>
+        <niveau>L2</niveau>
+    </etudiant>
+
+    <etudiant matricule="ETU-10004">
+        <nomPrenom>Ndèye Coumba Ndiaye</nomPrenom>
+        <email>coumba.ndiaye@isep.sn</email>
+        <filiere>Informatique</filiere>
+        <niveau>M2</niveau>
+    </etudiant>
+</etudiants>

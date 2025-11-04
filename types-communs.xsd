@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <!-- ISBN -->
+    <xs:simpleType name="ISBNType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="\d{3}-\d-\d{4}-\d{4}-\d"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Email -->
+    <xs:simpleType name="EmailType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Matricule étudiant -->
+    <xs:simpleType name="MatriculeEtudiantType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="ETU-\d{5}"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Numéro d’emprunt -->
+    <xs:simpleType name="NumeroEmpruntType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="EMP-\d{6}"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+</xs:schema>
